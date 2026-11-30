@@ -1,5 +1,1 @@
-# Naga-Mani
-# Naga-Mani
-# Naga-Mani
-# Naga-Mani
-# Naga-Mani
+These is my firsrt  repository
